@@ -1,20 +1,23 @@
 #include<stdio.h>
-#include<math.h>
-
-
-int percentage(int math,int s, int sans);
-    
+void swap(int a,int b);
+void swapptr(int* a,int* b);
 
 int main(){
-    
-    percentage(98,99,99);
-    return 0;
-
+   int x =3, y =5;
+   swap(x,y);
+   swapptr(&x,&y);
+   printf("a = %d & b = %d",x,y);
+   return 0;
 }
 
-int percentage(int math, int s, int sans){
-    
-    int per = (s+math+sans)/3;
-    printf("the percentaeg is %d",per);
-    
-}  
+void swap(int a, int b){
+    int t = a;
+    a= b;
+    b = t;
+    printf("a = %d & b = %d\n",a,b);
+}
+ void swapptr(int* a,int* b){
+    int t= *a;
+    *a = *b;
+    *b = t;
+ }

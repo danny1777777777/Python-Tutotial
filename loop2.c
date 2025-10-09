@@ -1,17 +1,17 @@
 //calculate price
-void calculateprice(float value);
+void docalc(int a,int b, int*sum,int* prod, int* avg);
 
 
 #include<stdio.h>
 int main(){
-    float n;
-    printf("enter your price:");
-    scanf("%f",&n);
-
-    calculateprice(n);
-}
-void calculateprice(float value){
-    value = value +(0.18*value);
-    printf("final price includive of all taxes is %f",value);
+    int a=3,b=2,sum,prod,avg;
+    docalc(a,b,&sum,&prod,&avg);
+    printf("sum = %d & prod = %d, avg %d",sum,prod,avg);
     
 }
+void docalc(int a,int b, int*sum,int* prod, int* avg){
+     *prod= a*b;
+     *avg= (a+b)/2;
+     *sum=a+b;
+}
+    

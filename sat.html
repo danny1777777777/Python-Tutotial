@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>B.Tech 1st Year Syllabus</title>
+<style>
+  body {
+    font-family: "Poppins", sans-serif;
+    background: #f8f9fc;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+  }
+  h1 {
+    text-align: center;
+    color: #004aad;
+  }
+  .subject {
+    background: #004aad;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 10px 0;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  .subject:hover {
+    background: #003380;
+  }
+  .unit {
+    background: white;
+    margin: 6px 0 6px 20px;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  }
+  .subtopics {
+    margin: 4px 0 8px 40px;
+    background: #eef3ff;
+    padding: 8px 12px;
+    border-radius: 6px;
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.2s ease-out;
+  }
+  .subtopics.open {
+    max-height: 500px;
+    transition: max-height 0.2s ease-in;
+  }
+  .units {
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.2s ease-out;
+  }
+  .units.open {
+    max-height: 2000px;
+    transition: max-height 0.2s ease-in;
+  }
+</style>
+</head>
+<body>
+<h1>B.Tech 1st Year Syllabus</h1>
+
+<div class="subject" onclick="toggleUnits(this)">Mathematics</div>
+<div class="units">
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-I: Matrices (8L)</div>
+  <div class="subtopics">
+    <p>• Rank of a matrix by Echelon and Normal form</p>
+    <p>• Inverse of Non-singular matrices by Gauss-Jordan method</p>
+    <p>• System of linear equations – Homogeneous & Non-Homogeneous</p>
+    <p>• Gauss Seidel Iteration Method</p>
+  </div>
+
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-II: Eigen values & Eigen vectors (10L)</div>
+  <div class="subtopics">
+    <p>• Linear and Orthogonal Transformations</p>
+    <p>• Eigen values, Eigen vectors, and properties</p>
+    <p>• Diagonalization of a matrix</p>
+    <p>• Cayley-Hamilton Theorem, matrix inverse and power</p>
+    <p>• Quadratic forms and nature of quadratic forms</p>
+    <p>• Canonical form reduction by Orthogonal Transformation</p>
+  </div>
+
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-III: Single Variable Calculus (10L)</div>
+  <div class="subtopics">
+    <p>• Limits and Continuity of functions</p>
+    <p>• Rolle’s theorem, Lagrange’s and Cauchy’s Mean Value theorems</p>
+    <p>• Taylor’s Series (without proof)</p>
+    <p>• Curve Tracing in Cartesian coordinates</p>
+  </div>
+
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-IV: Multivariable Calculus – Partial Differentiation (10L)</div>
+  <div class="subtopics">
+    <p>• Limit and Continuity in several variables</p>
+    <p>• Euler’s Theorem, Total derivative, Jacobian</p>
+    <p>• Functional dependence and independence</p>
+    <p>• Maxima and minima of two/three variables (Lagrange multipliers)</p>
+  </div>
+
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-V: Multivariable Calculus – Integration (10L)</div>
+  <div class="subtopics">
+    <p>• Evaluation of Double Integrals (Cartesian & Polar)</p>
+    <p>• Change of order and variables in double integrals</p>
+    <p>• Evaluation of Triple Integrals</p>
+    <p>• Cartesian to Spherical & Cylindrical transformations</p>
+    <p>• Applications: Areas and Volumes</p>
+  </div>
+</div>
+
+<!-- Repeat similar pattern for other subjects -->
+<div class="subject" onclick="toggleUnits(this)">Applied Engineering Physics</div>
+<div class="units">
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-I: Crystallography</div>
+  <div class="subtopics">
+    <p>• Crystal systems and Bravais lattices</p>
+    <p>• Miller indices, interplanar spacing</p>
+    <p>• X-ray diffraction, Bragg’s law</p>
+  </div>
+
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-II: Wave Optics</div>
+  <div class="subtopics">
+    <p>• Interference, Diffraction, Polarization</p>
+    <p>• Michelson’s Interferometer applications</p>
+  </div>
+
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-III: Lasers and Fiber Optics</div>
+  <div class="subtopics">
+    <p>• Laser principle, types, and applications</p>
+    <p>• Optical fibers: types and losses</p>
+  </div>
+
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-IV: Quantum Mechanics</div>
+  <div class="subtopics">
+    <p>• Dual nature of matter, de Broglie wavelength</p>
+    <p>• Schrödinger’s equation, particle in a box</p>
+  </div>
+
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-V: Semiconductors</div>
+  <div class="subtopics">
+    <p>• Energy bands, intrinsic & extrinsic semiconductors</p>
+    <p>• Hall effect, applications in devices</p>
+  </div>
+</div>
+
+<div class="subject" onclick="toggleUnits(this)">Basic Electrical Engineering</div>
+<div class="units">
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-I: DC Circuits</div>
+  <div class="subtopics">
+    <p>• Ohm’s and Kirchhoff’s laws</p>
+    <p>• Mesh and Nodal analysis</p>
+    <p>• Superposition, Thevenin, and Norton’s theorems</p>
+  </div>
+
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-II: AC Circuits</div>
+  <div class="subtopics">
+    <p>• Phasor representation, impedance and reactance</p>
+    <p>• Power factor, Resonance</p>
+  </div>
+
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-III: Transformers</div>
+  <div class="subtopics">
+    <p>• Principle, construction, EMF equation</p>
+    <p>• Efficiency and regulation</p>
+  </div>
+
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-IV: Electrical Machines</div>
+  <div class="subtopics">
+    <p>• DC generators and motors – principle and characteristics</p>
+    <p>• Induction motors – types and working</p>
+  </div>
+
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-V: Electrical Measurements</div>
+  <div class="subtopics">
+    <p>• Ammeter, Voltmeter, Wattmeter</p>
+    <p>• Energy meters and basics of electrical safety</p>
+  </div>
+</div>
+
+<div class="subject" onclick="toggleUnits(this)">Programming for Problem Solving</div>
+<div class="units">
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-I: Introduction to Programming</div>
+  <div class="subtopics">
+    <p>• Algorithms, flowcharts, and basic structure of C programs</p>
+  </div>
+
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-II: Control Statements</div>
+  <div class="subtopics">
+    <p>• Decision making: if, switch</p>
+    <p>• Loops: for, while, do-while</p>
+  </div>
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-III: Arrays and Strings</div>
+  <div class="subtopics">
+    <p>• 1D and 2D arrays, string handling functions</p>
+  </div>
+
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-IV: Functions and Pointers</div>
+  <div class="subtopics">
+    <p>• User-defined functions, recursion</p>
+    <p>• Pointers and dynamic memory allocation</p>
+  </div>
+
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-V: Structures and File Handling</div>
+  <div class="subtopics">
+    <p>• Structures, unions, and file operations</p>
+  </div>
+</div>
+
+<div class="subject" onclick="toggleUnits(this)">Engineering Drawing & CAD</div>
+<div class="units">
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-I: Introduction to Engineering Drawing</div>
+  <div class="subtopics">
+    <p>• Drawing instruments, standards, and scales</p>
+  </div>
+
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-II: Orthographic Projections</div>
+  <div class="subtopics">
+    <p>• Projection of points, lines, and planes</p>
+  </div>
+
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-III: Projections of Solids</div>
+  <div class="subtopics">
+    <p>• Projection of prisms, pyramids, and solids in different positions</p>
+  </div>
+
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-IV: Isometric Projections</div>
+  <div class="subtopics">
+    <p>• Isometric view and projection of simple objects</p>
+  </div>
+
+  <div class="unit" onclick="toggleSubtopics(this)">UNIT-V: Introduction to CAD</div>
+  <div class="subtopics">
+    <p>• Basics of AutoCAD and drawing commands</p>
+  </div>
+</div>
+
+<script>
+  function toggleUnits(subjectElement) {
+    const nextUnits = subjectElement.nextElementSibling;
+    nextUnits.classList.toggle("open");
+  }
+
+  function toggleSubtopics(unitElement) {
+    const subtopics = unitElement.nextElementSibling;
+    subtopics.classList.toggle("open");
+    event.stopPropagation(); // Prevent closing subject unintentionally
+  }
+</script>
+</body>
+</html>
